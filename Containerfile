@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: © 2025 Nfrastack <code@nfrastack.com>
+# SPDX-FileCopyrightText: © 2026 Nfrastack <code@nfrastack.com>
 #
 # SPDX-License-Identifier: MIT
 
@@ -19,7 +19,7 @@ LABEL \
 
 ARG \
     MOSQUITTO_REPO_URL="https://github.com/eclipse/mosquitto" \
-    MOSQUITTO_VERSION="v2.1.0"
+    MOSQUITTO_VERSION="v2.1.2"
 
 COPY CHANGELOG.md /usr/src/container/CHANGELOG.md
 COPY LICENSE /usr/src/container/LICENSE
